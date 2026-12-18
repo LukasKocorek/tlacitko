@@ -51,13 +51,18 @@ int main(void)
 {
   
     uint32_t time = 0;
+    bool btn_state = PUSH(BTN);
 
     init();
 
     while (1) {
-        if (milis() - time > 333 ) {
-            REVERSE(LED); 
+        if (milis() - time > 10 ) {
             time = milis();
+
+            if (btn_state != 1 && PUSH(BTN) == 1){
+                REVERSE(LED);
+            }
+            btn_state = PUSH(BTN);
             //printf("%ld\n", time);
         }
         //delay_ms(333);

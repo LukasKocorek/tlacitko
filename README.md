@@ -1,4 +1,4 @@
-# Tlacitko
+# Tlacitko přepíná svit
 
 ## Účel/Zadání/Funkce
 
@@ -31,3 +31,4 @@ ale vše jsem implementoval a prozkoumal.
 
 Svou práci bych ohodnotil výborně. Nepracoval jsem sice samostatně,
 ale nakonec jsem hotový projekt smazal a vytvořil ho celý znovu sám.
+# tlacitko
